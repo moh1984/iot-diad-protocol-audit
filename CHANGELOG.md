@@ -1,5 +1,34 @@
 # Changelog
 
+## v1.2.0 — 2026-12-13
+
+The article is published: *International Journal of Safety and Security
+Engineering* 16(10): 2205-2215, doi:10.18280/ijsse.161002, available online
+31 October 2026.
+
+No analysis script, configuration, random seed or reported value differs from
+v1.1.0. That release remains available unchanged, because the article's Data
+Availability statement and Appendix cite it by name; either release reproduces the
+published tables and figures.
+
+### Added
+
+- `paper/` — the published PDF, redistributed under CC BY 4.0.
+- `CITATION.cff` — a `preferred-citation` entry carrying the journal reference, so
+  GitHub's **Cite this repository** button returns it; ORCID identifiers for all
+  five authors; keywords.
+
+### Changed
+
+- README — DOI badge, published reference in place of the "manuscript under
+  review" note, a `@article` BibTeX entry in place of `@misc`, a table explaining
+  which release to use, and a licence note covering the article as distinct from
+  the code.
+- `CITATION.cff` — version, release date, and Mjlae's primary affiliation, which
+  the published article gives as Jerash University.
+
+---
+
 ## v1.1.0 — 2026-09-16
 
 Accompanies the revised manuscript submitted to the *International Journal of

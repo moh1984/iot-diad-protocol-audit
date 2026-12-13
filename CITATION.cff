@@ -5,21 +5,68 @@ type: software
 authors:
   - family-names: "Alkhazaleh"
     given-names: "Mohammad"
+    orcid: "https://orcid.org/0000-0002-4630-7783"
     affiliation: "Isra University, Amman, Jordan"
+    email: "m.alkhazaleh@iu.edu.jo"
   - family-names: "Baklizi"
     given-names: "Mahmoud"
+    orcid: "https://orcid.org/0000-0002-4164-2611"
     affiliation: "University of Petra, Amman, Jordan"
   - family-names: "Mjlae"
     given-names: "Salameh A."
-    affiliation: "Al-Balqa Applied University, Al-Salt, Jordan"
+    orcid: "https://orcid.org/0000-0002-6750-695X"
+    affiliation: "Jerash University, Jerash, Jordan"
   - family-names: "Alzghoul"
     given-names: "Musab"
+    orcid: "https://orcid.org/0000-0003-1490-9955"
     affiliation: "Isra University, Amman, Jordan"
   - family-names: "Al Sardy"
     given-names: "Loui"
-    affiliation: "Friedrich-Alexander University Erlangen-Nurnberg, Erlangen, Germany"
+    orcid: "https://orcid.org/0000-0002-8461-5154"
+    affiliation: "Friedrich-Alexander-Universität Erlangen-Nürnberg, Erlangen, Germany"
     email: "loui.alsardy@fau.de"
 license: MIT
-version: "1.1.0"
-date-released: "2026-09-16"
+version: "1.2.0"
+date-released: "2026-12-13"
 repository-code: "https://github.com/moh1984/iot-diad-protocol-audit"
+keywords:
+  - "intrusion detection"
+  - "Internet of Things"
+  - "evaluation methodology"
+  - "experimental validity"
+  - "class imbalance"
+  - "random forest"
+  - "reproducibility"
+preferred-citation:
+  type: article
+  title: "Unexamined Defaults Inflate IoT Intrusion Detection Results: A Protocol Audit on CIC IoT-DIAD 2024"
+  journal: "International Journal of Safety and Security Engineering"
+  publisher:
+    name: "International Information and Engineering Technology Association (IIETA)"
+  volume: 16
+  issue: 10
+  start: 2205
+  end: 2215
+  year: 2026
+  month: 10
+  doi: "10.18280/ijsse.161002"
+  url: "https://doi.org/10.18280/ijsse.161002"
+  issn: "2041-9031"
+  license: CC-BY-4.0
+  authors:
+    - family-names: "Alkhazaleh"
+      given-names: "Mohammad"
+      orcid: "https://orcid.org/0000-0002-4630-7783"
+      email: "m.alkhazaleh@iu.edu.jo"
+    - family-names: "Baklizi"
+      given-names: "Mahmoud"
+      orcid: "https://orcid.org/0000-0002-4164-2611"
+    - family-names: "Mjlae"
+      given-names: "Salameh A."
+      orcid: "https://orcid.org/0000-0002-6750-695X"
+    - family-names: "Alzghoul"
+      given-names: "Musab"
+      orcid: "https://orcid.org/0000-0003-1490-9955"
+    - family-names: "Al Sardy"
+      given-names: "Loui"
+      orcid: "https://orcid.org/0000-0002-8461-5154"

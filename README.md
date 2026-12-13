@@ -1,7 +1,14 @@
 # Protocol audit on CIC IoT-DIAD 2024
 
+[![DOI](https://img.shields.io/badge/DOI-10.18280%2Fijsse.161002-blue)](https://doi.org/10.18280/ijsse.161002)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-green)](LICENSE)
+[![Paper: CC BY 4.0](https://img.shields.io/badge/paper-CC%20BY%204.0-lightgrey)](https://creativecommons.org/licenses/by/4.0/)
+
 Code and results for *Unexamined Defaults Inflate IoT Intrusion Detection Results:
-A Protocol Audit on CIC IoT-DIAD 2024*.
+A Protocol Audit on CIC IoT-DIAD 2024*, published in the *International Journal of
+Safety and Security Engineering* 16(10): 2205-2215
+([doi:10.18280/ijsse.161002](https://doi.org/10.18280/ijsse.161002)). The published
+PDF is in [`paper/`](paper/).
 
 The paper audits four routine decisions in flow-based IoT intrusion detection —
 how records are sampled, how they are partitioned, how balancing is compared, and
@@ -224,19 +231,47 @@ from `rev4_depth_sweep_20seeds_summary.csv`. Figure numbering matches the paper.
 
 ## Citing
 
+The article is published open access under CC BY 4.0:
+
+> Alkhazaleh, M., Baklizi, M., Mjlae, S.A., Alzghoul, M., Al Sardy, L. (2026).
+> Unexamined defaults inflate IoT intrusion detection results: A protocol audit on
+> CIC IoT-DIAD 2024. *International Journal of Safety and Security Engineering*,
+> 16(10): 2205-2215. <https://doi.org/10.18280/ijsse.161002>
+
 ```bibtex
-@misc{alkhazaleh2026audit,
-  title   = {Unexamined Defaults Inflate IoT Intrusion Detection Results:
-             A Protocol Audit on CIC IoT-DIAD 2024},
+@article{alkhazaleh2026audit,
+  title   = {Unexamined Defaults Inflate {IoT} Intrusion Detection Results:
+             A Protocol Audit on {CIC} {IoT-DIAD} 2024},
   author  = {Alkhazaleh, Mohammad and Baklizi, Mahmoud and
              Mjlae, Salameh A. and Alzghoul, Musab and Al~Sardy, Loui},
+  journal = {International Journal of Safety and Security Engineering},
+  volume  = {16},
+  number  = {10},
+  pages   = {2205--2215},
   year    = {2026},
-  note    = {Manuscript under review, International Journal of Safety and
-             Security Engineering}
+  issn    = {2041-9031},
+  doi     = {10.18280/ijsse.161002}
 }
 ```
+
+`CITATION.cff` carries the same reference, so GitHub's **Cite this repository**
+button returns it in APA and BibTeX.
+
+### Which release to use
+
+| Release  | Corresponds to                                                       |
+| -------- | -------------------------------------------------------------------- |
+| `v1.1.0` | The manuscript-associated release cited in the article text          |
+| `v1.2.0` | Same code and results, plus the published article and its metadata   |
+
+`v1.1.0` is retained unchanged, because the article's Data Availability statement
+and Appendix name it. No analysis script, configuration, seed or reported value
+differs between the two.
 
 ## License
 
 Code released under the MIT License (see `LICENSE`). The dataset is subject to the
-terms of the Canadian Institute for Cybersecurity.
+terms of the Canadian Institute for Cybersecurity. The published article in
+`paper/` is © 2026 the authors, licensed [CC BY
+4.0](https://creativecommons.org/licenses/by/4.0/) and redistributed here under
+those terms.
